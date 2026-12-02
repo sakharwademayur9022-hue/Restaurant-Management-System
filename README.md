@@ -1,50 +1,19 @@
+# React + Vite
 
-# 🍽️ Restaurant Management System
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## 📌 About the Project
+Currently, two official plugins are available:
 
-The **Restaurant Management System** is a web-based application designed to automate and simplify daily restaurant operations. It provides an efficient platform for managing food menus, customer orders, table reservations, billing, and restaurant activities.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-The system aims to improve operational efficiency, reduce manual work, and provide a smooth experience for both restaurant administrators and customers.
+## React Compiler
 
-## ✨ Key Features
+The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
 
-- **User Authentication:** Secure login and registration.
-- **Menu Management:** Add, update, delete, and view food items.
-- **Order Management:** Place orders and track order status.
-- **Table Reservations:** Manage customer table bookings.
-- **Billing System:** Generate and manage customer bills.
-- **Admin Dashboard:** Monitor restaurant activities.
-- **Customer Management:** Maintain customer information.
-- **Responsive Design:** Accessible across desktop, tablet, and mobile devices.
+Note: This will impact Vite dev & build performances.
+You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
 
-## 🛠️ Technologies Used
+## Expanding the Oxlint configuration
 
-- Frontend: React.js, HTML, CSS, JavaScript
-- Backend: Node.js, Express.js
-- Database: MongoDB
-- Authentication: JWT
-
-## 🎯 Project Objectives
-
-- Digitize restaurant management operations.
-- Improve order processing and billing.
-- Simplify menu and reservation management.
-- Reduce manual errors and save time.
-- Provide a user-friendly restaurant management platform.
-
-## 🚀 Future Enhancements
-
-- Online payment integration.
-- Real-time order tracking.
-- Sales and revenue analytics.
-- Email and SMS notifications.
-- Customer reviews and ratings.
-
-## 👨‍💻 Developer
-
-Developed as a web development project to demonstrate full-stack development skills.
-
-## 📄 License
-
-This project is intended for educational and development purposes.
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
